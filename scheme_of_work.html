@@ -2,25 +2,40 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Scheme Of Work</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scheme of Work</title>
 
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6f9;padding:20px;}
-.container{max-width:1000px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
-h1,h2{text-align:center;color:#003366;}
-input,textarea{width:100%;padding:10px;margin-top:5px;margin-bottom:15px;border:1px solid #ccc;border-radius:5px;}
-button{background:#003366;color:white;padding:12px 20px;border:none;border-radius:6px;cursor:pointer;}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
-.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);text-align:center;}
-.card a{text-decoration:none;color:#003366;font-weight:bold;}
+.container{max-width:1100px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h1{text-align:center;color:#003366;}
+table{width:100%;border-collapse:collapse;margin-top:15px;}
+table,th,td{border:1px solid #ccc;}
+th,td{padding:10px;text-align:left;}
+input,textarea,select{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:5px;box-sizing:border-box;}
+textarea{min-height:80px;}
+button{margin-top:20px;padding:12px 20px;background:#003366;color:white;border:none;border-radius:6px;font-size:16px;cursor:pointer;}
+button:hover{background:#00509e;}
+.section{margin-top:25px;}
 </style>
 
 </head>
 <body>
 <div class="container">
-<h1>Scheme Of Work</h1>
-<form action="mailto:school@example.com,mjosuit@gmail.com" method="POST" enctype="text/plain">
-<label>Course Unit</label><input type='text' name='course_unit' /><label>Week</label><input type='text' name='week' /><label>Topic</label><input type='text' name='topic' /><label>Objectives</label><textarea name='objectives'></textarea>
+<h1>Scheme of Work</h1>
+<form action="https://formsubmit.co/mjosuit@gmail.com" method="POST">
+<input type="hidden" name="_captcha" value="false">
+
+<label>Course Unit</label><input type="text" name="course">
+<label>Semester</label><input type="text" name="semester">
+<table>
+<tr><th>Week</th><th>Topic</th><th>Objectives</th><th>Methods</th><th>Resources</th></tr>
+<tr><td>1</td><td><input name="topic1"></td><td><input name="obj1"></td><td><input name="method1"></td><td><input name="resource1"></td></tr>
+<tr><td>2</td><td><input name="topic2"></td><td><input name="obj2"></td><td><input name="method2"></td><td><input name="resource2"></td></tr>
+<tr><td>3</td><td><input name="topic3"></td><td><input name="obj3"></td><td><input name="method3"></td><td><input name="resource3"></td></tr>
+</table>
+
 <button type="submit">Submit Form</button>
 </form>
 </div>
