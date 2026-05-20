@@ -2,44 +2,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Teaching Timetable</title>
 
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6f9;padding:20px;}
-.container{max-width:1100px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
-h1{text-align:center;color:#003366;}
-table{width:100%;border-collapse:collapse;margin-top:15px;}
-table,th,td{border:1px solid #ccc;}
-th,td{padding:10px;text-align:left;}
-input,textarea,select{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:5px;box-sizing:border-box;}
-textarea{min-height:80px;}
-button{margin-top:20px;padding:12px 20px;background:#003366;color:white;border:none;border-radius:6px;font-size:16px;cursor:pointer;}
-button:hover{background:#00509e;}
-.section{margin-top:25px;}
+.container{max-width:1000px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h1,h2{text-align:center;color:#003366;}
+input,textarea{width:100%;padding:10px;margin-top:5px;margin-bottom:15px;border:1px solid #ccc;border-radius:5px;}
+button{background:#003366;color:white;padding:12px 20px;border:none;border-radius:6px;cursor:pointer;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);text-align:center;}
+.card a{text-decoration:none;color:#003366;font-weight:bold;}
 </style>
 
 </head>
 <body>
 <div class="container">
 <h1>Teaching Timetable</h1>
-<form action="https://formsubmit.co/mjosuit@gmail.com" method="POST">
-<input type="hidden" name="_captcha" value="false">
-
-<div class="section">
-<label>Lecturer Name</label><input type="text" name="lecturer">
-<label>Semester</label><input type="text" name="semester">
-<table>
-<tr><th>Day</th><th>Time</th><th>Course Unit</th><th>Venue</th></tr>
-<tr><td>Monday</td><td><input type="text" name="monday_time"></td><td><input type="text" name="monday_course"></td><td><input type="text" name="monday_venue"></td></tr>
-<tr><td>Tuesday</td><td><input type="text" name="tuesday_time"></td><td><input type="text" name="tuesday_course"></td><td><input type="text" name="tuesday_venue"></td></tr>
-<tr><td>Wednesday</td><td><input type="text" name="wednesday_time"></td><td><input type="text" name="wednesday_course"></td><td><input type="text" name="wednesday_venue"></td></tr>
-<tr><td>Thursday</td><td><input type="text" name="thursday_time"></td><td><input type="text" name="thursday_course"></td><td><input type="text" name="thursday_venue"></td></tr>
-<tr><td>Friday</td><td><input type="text" name="friday_time"></td><td><input type="text" name="friday_course"></td><td><input type="text" name="friday_venue"></td></tr>
-</table>
-</div>
-
+<form action="mailto:school@example.com,mjosuit@gmail.com" method="POST" enctype="text/plain">
+<label>Lecturer Name</label><input type='text' name='lecturer_name' /><label>Monday Schedule</label><input type='text' name='monday_schedule' /><label>Tuesday Schedule</label><input type='text' name='tuesday_schedule' /><label>Wednesday Schedule</label><input type='text' name='wednesday_schedule' />
 <button type="submit">Submit Form</button>
 </form>
 </div>

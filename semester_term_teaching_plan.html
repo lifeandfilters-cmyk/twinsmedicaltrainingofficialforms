@@ -2,40 +2,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Semester / Term Teaching Plan</title>
+<title>Semester Term Teaching Plan</title>
 
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6f9;padding:20px;}
-.container{max-width:1100px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
-h1{text-align:center;color:#003366;}
-table{width:100%;border-collapse:collapse;margin-top:15px;}
-table,th,td{border:1px solid #ccc;}
-th,td{padding:10px;text-align:left;}
-input,textarea,select{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:5px;box-sizing:border-box;}
-textarea{min-height:80px;}
-button{margin-top:20px;padding:12px 20px;background:#003366;color:white;border:none;border-radius:6px;font-size:16px;cursor:pointer;}
-button:hover{background:#00509e;}
-.section{margin-top:25px;}
+.container{max-width:1000px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h1,h2{text-align:center;color:#003366;}
+input,textarea{width:100%;padding:10px;margin-top:5px;margin-bottom:15px;border:1px solid #ccc;border-radius:5px;}
+button{background:#003366;color:white;padding:12px 20px;border:none;border-radius:6px;cursor:pointer;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);text-align:center;}
+.card a{text-decoration:none;color:#003366;font-weight:bold;}
 </style>
 
 </head>
 <body>
 <div class="container">
-<h1>Semester / Term Teaching Plan</h1>
-<form action="https://formsubmit.co/mjosuit@gmail.com" method="POST">
-<input type="hidden" name="_captcha" value="false">
-
-<label>Lecturer</label><input type="text" name="lecturer">
-<label>Semester</label><input type="text" name="semester">
-<label>Course Unit</label><input type="text" name="course">
-<table>
-<tr><th>Week</th><th>Content</th><th>Activities</th><th>Assessment</th></tr>
-<tr><td>1</td><td><input name="content1"></td><td><input name="activity1"></td><td><input name="assessment1"></td></tr>
-<tr><td>2</td><td><input name="content2"></td><td><input name="activity2"></td><td><input name="assessment2"></td></tr>
-</table>
-
+<h1>Semester Term Teaching Plan</h1>
+<form action="mailto:school@example.com,mjosuit@gmail.com" method="POST" enctype="text/plain">
+<label>Semester</label><input type='text' name='semester' /><label>Course Unit</label><input type='text' name='course_unit' /><label>Weekly Activities</label><textarea name='weekly_activities'></textarea><label>Assessment Methods</label><input type='text' name='assessment_methods' />
 <button type="submit">Submit Form</button>
 </form>
 </div>

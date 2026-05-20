@@ -2,39 +2,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Academic Calendar</title>
 
 <style>
 body{font-family:Arial,sans-serif;background:#f4f6f9;padding:20px;}
-.container{max-width:1100px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
-h1{text-align:center;color:#003366;}
-table{width:100%;border-collapse:collapse;margin-top:15px;}
-table,th,td{border:1px solid #ccc;}
-th,td{padding:10px;text-align:left;}
-input,textarea,select{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:5px;box-sizing:border-box;}
-textarea{min-height:80px;}
-button{margin-top:20px;padding:12px 20px;background:#003366;color:white;border:none;border-radius:6px;font-size:16px;cursor:pointer;}
-button:hover{background:#00509e;}
-.section{margin-top:25px;}
+.container{max-width:1000px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h1,h2{text-align:center;color:#003366;}
+input,textarea{width:100%;padding:10px;margin-top:5px;margin-bottom:15px;border:1px solid #ccc;border-radius:5px;}
+button{background:#003366;color:white;padding:12px 20px;border:none;border-radius:6px;cursor:pointer;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);text-align:center;}
+.card a{text-decoration:none;color:#003366;font-weight:bold;}
 </style>
 
 </head>
 <body>
 <div class="container">
 <h1>Academic Calendar</h1>
-<form action="https://formsubmit.co/mjosuit@gmail.com" method="POST">
-<input type="hidden" name="_captcha" value="false">
-
-<label>Academic Year</label><input type="text" name="year">
-<table>
-<tr><th>Activity</th><th>Start Date</th><th>End Date</th></tr>
-<tr><td>Opening Day</td><td><input type="date" name="open_start"></td><td><input type="date" name="open_end"></td></tr>
-<tr><td>Examinations</td><td><input type="date" name="exam_start"></td><td><input type="date" name="exam_end"></td></tr>
-<tr><td>Holiday</td><td><input type="date" name="holiday_start"></td><td><input type="date" name="holiday_end"></td></tr>
-</table>
-
+<form action="mailto:school@example.com,mjosuit@gmail.com" method="POST" enctype="text/plain">
+<label>Academic Year</label><input type='text' name='academic_year' /><label>Opening Date</label><input type='text' name='opening_date' /><label>Examination Date</label><input type='text' name='examination_date' /><label>Closing Date</label><input type='text' name='closing_date' />
 <button type="submit">Submit Form</button>
 </form>
 </div>
